@@ -1,0 +1,14 @@
+[package]
+name = "kernkit"
+version = "0.1.0"
+edition = "2024"
+description = "Visual pair-kerning workbench for the Barian font"
+license = "MIT"
+publish = false
+
+[dependencies]
+egui = "0.38"
+eframe = { version = "0.38", features = ["accesskit", "default_fonts", "glow", "wayland", "x11"] }
+ttf-parser = "0.25.1"
+rustybuzz = "0.20"
+lyon = "1.0"
